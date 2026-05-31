@@ -1,5 +1,7 @@
 export default function handler(req, res) {
+  const nombre = req.query.nombre || "Estudiante";
+
   res.status(200).json({
-    mensaje: "Ignacio y Luisa les saluda desde la nube ☁️"
+    mensaje: `Hola ${nombre}`
   });
 }
